@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family:"DM Sans","Noto Sans TC",sans-serif; color-scheme:light; font-synthesis:none; text-rendering:optimizeLegibility; }
+:root.dark { color-scheme:dark; }
+* { box-sizing:border-box; }
+body { margin:0; min-width:320px; }
+button,input,textarea,select { font:inherit; }
+button { cursor:pointer; }
+.app-shell { min-height:100vh; }
+.brand-mark { display:flex; height:42px; width:42px; align-items:center; justify-content:center; border-radius:14px; color:#fff; background:linear-gradient(145deg,#7795b9,#526f94); box-shadow:0 6px 15px #647fa333; }
+.nav-item { display:flex; width:100%; align-items:center; gap:12px; border-radius:12px; padding:11px 13px; text-align:left; color:#718096; font-size:13px; font-weight:500; transition:.2s; }
+.nav-item:hover { background:#f3f6fa; color:#536f92; }
+.dark .nav-item:hover { background:#263244; }
+.nav-active { background:#edf2f8; color:#405d80; font-weight:700; }
+.dark .nav-active { background:#29374a; color:#c5d6ed; }
+.subject-link { display:flex; width:100%; align-items:center; gap:10px; border-radius:10px; padding:9px 12px; color:#64748b; font-size:12px; text-align:left; }
+.subject-link:hover,.subject-selected { background:#f1f5f9; color:#405d80; }
+.dark .subject-link:hover,.dark .subject-selected { background:#29374a; color:#dbeafe; }
+.stat-card { transition:transform .2s,box-shadow .2s; }
+.stat-card:hover,.note-card:hover { transform:translateY(-2px); box-shadow:0 14px 32px rgba(34,48,68,.09); }
+.stat-icon { display:flex; height:38px; width:38px; align-items:center; justify-content:center; border-radius:12px; }
+.stat-icon.blue { color:#5f7fa7; background:#edf3fa; }
+.stat-icon.green { color:#668b70; background:#edf5ef; }
+.stat-icon.amber { color:#b58b4f; background:#fbf4e8; }
+.stat-icon.rose { color:#b17f85; background:#f9eff0; }
+.dark .stat-icon { background:#334155; color:#cbd5e1; }
+.filter-chip { border-radius:999px; padding:7px 13px; font-size:12px; color:#8490a0; background:transparent; }
+.filter-chip:hover { background:#f1f5f9; }
+.filter-on { color:#536f92; background:#edf2f8; font-weight:600; }
+.dark .filter-on { color:#dbeafe; background:#334155; }
+.task-row { display:flex; align-items:center; gap:12px; border:1px solid #edf0f4; border-radius:13px; padding:12px; transition:.2s; }
+.task-row:hover { border-color:#cbd8e7; background:#fbfcfe; }
+.dark .task-row { border-color:#334155; }
+.dark .task-row:hover { background:#263244; }
+.task-complete { background:#fafbfc; }
+.dark .task-complete { background:#1e293b; }
+.icon-action { display:flex; height:30px; width:30px; align-items:center; justify-content:center; border-radius:8px; color:#9aa5b3; }
+.icon-action:hover { background:#edf2f8; color:#536f92; }
+.dark .icon-action:hover { background:#334155; }
+.pomodoro-card { color:white; border:0; background:linear-gradient(145deg,#718db1 0%,#526f94 55%,#405d80 100%); box-shadow:0 12px 28px rgba(76,103,139,.2); }
+.pomodoro-card [class*="text-slate"] { color:rgba(255,255,255,.72); }
+.note-card { transition:transform .2s,box-shadow .2s; }
+.subject-card { display:flex; flex-direction:column; align-items:flex-start; border:1px solid #e2e8f0; border-radius:18px; padding:22px; background:white; text-align:left; transition:.2s; }
+.subject-card:hover,.subject-card-active { border-color:#9fb2ca; box-shadow:0 10px 25px rgba(60,86,119,.08); transform:translateY(-2px); }
+.dark .subject-card { background:#1e293b; border-color:#334155; }
+.dark .subject-card-active { border-color:#647fa3; }
+.form-select { height:44px; width:100%; border:1px solid #e2e8f0; border-radius:12px; background:white; padding:0 12px; font-size:14px; outline:none; }
+.form-select:focus { border-color:#647fa3; box-shadow:0 0 0 3px #647fa322; }
+.dark .form-select { background:#0f172a; color:#f1f5f9; border-color:#475569; }
+.toast-message { position:fixed; z-index:100; bottom:24px; left:50%; transform:translateX(-50%); display:flex; align-items:center; gap:9px; border-radius:999px; background:#263b55; color:white; padding:12px 18px; font-size:13px; box-shadow:0 10px 30px #0f172a33; }
+@media (max-width:640px) { .task-row { gap:8px; padding:10px; } .task-row > span { display:none; } }
